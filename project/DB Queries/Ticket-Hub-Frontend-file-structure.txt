@@ -1,0 +1,55 @@
+📦Ticket-Hub-Frontend
+ ┣ 📂public
+ ┃ ┣ 📜logo.svg
+ ┃ ┗ 📜vite.svg
+ ┣ 📂src
+ ┃ ┣ 📂assets
+ ┃ ┃ ┗ 📜react.svg
+ ┃ ┣ 📂Components
+ ┃ ┃ ┣ 📜BookingModal.jsx
+ ┃ ┃ ┣ 📜EditBookingModal.jsx
+ ┃ ┃ ┗ 📜Logout.jsx
+ ┃ ┣ 📂Guards
+ ┃ ┃ ┣ 📜AuthGuard.jsx
+ ┃ ┃ ┗ 📜RoleIndex.jsx
+ ┃ ┣ 📂Helper
+ ┃ ┃ ┣ 📜formatDate.js
+ ┃ ┃ ┣ 📜generateSeat.js
+ ┃ ┃ ┗ 📜getStatus.js
+ ┃ ┣ 📂Layout
+ ┃ ┃ ┣ 📜AdminLayout.jsx
+ ┃ ┃ ┗ 📜UserLayout.jsx
+ ┃ ┣ 📂Pages
+ ┃ ┃ ┣ 📂AdminPages
+ ┃ ┃ ┃ ┣ 📜Bookings.jsx
+ ┃ ┃ ┃ ┣ 📜Dashboard.jsx
+ ┃ ┃ ┃ ┣ 📜Events.jsx
+ ┃ ┃ ┃ ┗ 📜SideBar.jsx
+ ┃ ┃ ┣ 📂CommonPages
+ ┃ ┃ ┃ ┣ 📜Login.css
+ ┃ ┃ ┃ ┣ 📜Login.jsx
+ ┃ ┃ ┃ ┣ 📜NotFound.css
+ ┃ ┃ ┃ ┣ 📜NotFound.jsx
+ ┃ ┃ ┃ ┣ 📜Register.css
+ ┃ ┃ ┃ ┣ 📜Register.jsx
+ ┃ ┃ ┃ ┣ 📜Unauthorized.css
+ ┃ ┃ ┃ ┗ 📜Unauthorized.jsx
+ ┃ ┃ ┗ 📂UserPages
+ ┃ ┃ ┃ ┣ 📜Dashboard.jsx
+ ┃ ┃ ┃ ┣ 📜Events.jsx
+ ┃ ┃ ┃ ┣ 📜Header.jsx
+ ┃ ┃ ┃ ┣ 📜MyBookings.jsx
+ ┃ ┃ ┃ ┗ 📜Profile.jsx
+ ┃ ┣ 📂Services
+ ┃ ┃ ┗ 📜ApiService.js
+ ┃ ┣ 📜App.css
+ ┃ ┣ 📜App.jsx
+ ┃ ┣ 📜index.css
+ ┃ ┗ 📜main.jsx
+ ┣ 📜.gitignore
+ ┣ 📜eslint.config.js
+ ┣ 📜index.html
+ ┣ 📜package-lock.json
+ ┣ 📜package.json
+ ┣ 📜README.md
+ ┗ 📜vite.config.js

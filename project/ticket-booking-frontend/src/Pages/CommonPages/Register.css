@@ -1,0 +1,142 @@
+.register-wrapper {
+
+  background-image: url("public/image2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat:  no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  overflow: hidden;
+}
+.register-container {
+  width: 410px;
+  height: auto;
+  padding: 14px;
+  border: 2px solid #070707;
+  border-radius: 10px;
+ background-color: #e4e2e35b;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 18px;
+  border-radius: 20px;
+}
+
+.logo-wrapper {
+  width: 64px;
+  height: 64px;
+  background: #130a04;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.logo-wrapper img {
+  width: 40px;
+}
+
+.register-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  color: #242323;
+}
+
+.register-subtitle {
+  text-align: center;
+  color: #520e43;
+  margin-top: 4px;
+}
+
+.register-form {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #0f4386;
+  font-weight: 500;
+}
+
+.input-wrapper {
+  position: relative;
+  margin-top: 6px;
+}
+
+.input-wrapper svg {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #a0a1a3;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 12px 16px 12px 40px;
+  border-radius: 999px;
+  border: 1px solid #0b065a;
+  background: #f3f4f6;
+  outline: none;
+}
+
+.input-wrapper input:focus {
+  border-color: #0886ec;
+  box-shadow: 0 0 0 2px rgba(251, 146, 60, 0.4);
+}
+
+.error-text {
+  font-size: 12px;
+  color: #ef4444;
+  margin-top: 4px;
+}
+
+.submit-btn {
+  margin-top: 4px;
+  padding: 12px;
+  border-radius: 999px;
+  background: #02335a;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: #02335a;
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-text {
+  text-align: center;
+  font-size: 14px;
+  color: #2a2e36;
+  margin-top: 12px;
+}
+
+.login-text button {
+  background: none;
+  border: none;
+  color: #02335a;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 4px;
+}
